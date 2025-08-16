@@ -1,0 +1,5 @@
+pysolr
+tika
+PyPDF2
+python-docx
+

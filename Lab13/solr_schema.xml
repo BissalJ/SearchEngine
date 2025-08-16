@@ -1,0 +1,10 @@
+<schema name="library" version="1.6">
+  <field name="id" type="string" indexed="true" stored="true" required="true"/>
+  <field name="content_txt" type="text_general" indexed="true" stored="true"/>
+  <field name="author_s" type="string" indexed="true" stored="true"/>
+  <field name="date_dt" type="pdate" indexed="true" stored="true"/>
+  <field name="hash_s" type="string" indexed="true" stored="true"/>
+  <uniqueKey>id</uniqueKey>
+  <defaultSearchField>content_txt</defaultSearchField>
+</schema>
+

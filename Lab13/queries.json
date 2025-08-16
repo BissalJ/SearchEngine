@@ -1,0 +1,23 @@
+[
+  {
+    "query": "machine learning algorithms",
+    "relevant": ["doc1.txt", "doc23.txt"]
+  },
+  {
+    "query": "climate change impact",
+    "relevant": ["doc5.txt", "doc8.txt"]
+  },
+  {
+    "query": "renewable energy sources",
+    "relevant": ["doc12.txt", "doc15.txt"]
+  },
+  {
+    "query": "artificial intelligence ethics",
+    "relevant": ["doc3.txt", "doc19.txt"]
+  },
+  {
+    "query": "data privacy regulations",
+    "relevant": ["doc7.txt", "doc21.txt"]
+  }
+]
+
